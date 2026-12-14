@@ -119,7 +119,7 @@ runs:
 
     - name: Create AWS ECR repository
       id: create-ecr-repo
-      uses: uspacy/aws-ecr-action@v1
+      uses: uspacy/aws-ecr-action@0c62d3638f310fe8e18026200eeb086b32b38d3e # v1
       with:
         repositoryName: ${{ inputs.namespace }}/${{ inputs.image_name }}
         scanOnPush: true
